@@ -1,4 +1,5 @@
-def greet(name):
-    return f"Hello, {name}"
+def greet():
+    return "Hello World"
 
 
+print(greet())
